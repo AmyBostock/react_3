@@ -1,0 +1,29 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Gradient background */
+body {
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%) fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+}
+
+/* Button colour */
+.btn-primary {
+  background-color: #6f42c1; /* Bootstrap purple */
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #5a32a3;
+}
